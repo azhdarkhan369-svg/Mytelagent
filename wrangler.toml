@@ -38,7 +38,7 @@ fallthrough = true
 [[d1_databases]]
 binding = "DB"
 database_name = "nova-db"
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "9a45a8c2-113b-450d-81d3-f24d74ee74fc"
 
 # ── R2 (optional, recommended) ────────────────────────────────────────────────
 # Media blobs (generated images, voice notes, uploads) default to the D1-backed
@@ -63,7 +63,7 @@ database_id = "00000000-0000-0000-0000-000000000000"
 [vars]
 ENVIRONMENT = "production"
 MAINTENANCE_MODE = "false"
-BOT_OWNER_ID = "1558272627"
+BOT_OWNER_ID = "835362451"
 # Optional: URL of the animated loading GIF used by the progress panel.
 LOADING_GIF_URL = ""
 
